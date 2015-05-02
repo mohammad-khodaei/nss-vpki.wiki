@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 In order to communicate with VeSPA, you can follow the steps below to configure and setup your client. In order to communicate, VeSPA uses XMLRPC, a remote procedure call function. Google protocol buffer is used to serialize, deserialize and the compression on the messages.
 
 Protocol Buffer
