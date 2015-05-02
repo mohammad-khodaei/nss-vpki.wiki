@@ -60,46 +60,46 @@ The code numbers below show the request and response type to communicate with th
 As demonstrated here, the protocol buffer message should be serialized and encoded in Base64 format before sending to the servers. The client should specify the first parameter in XMLRPC as ReqType? while the second parameter as the serialized encoded protocol buffer message. The details of each field is pinpointed in Tutorial.
 
 ## C/C++ APIs
-interfaces::msgVoucherReq_V2LTCA stV2LTCA;
+`interfaces::msgVoucherReq_V2LTCA stV2LTCA;`
 
-stV2LTCA.set_ireqtype(REQ_VOUCHER_VEHICLE_TO_LTCA_USING_PROTO_BUFF);
-stV2LTCA.set_strusername(strUserName);
-stV2LTCA.set_strpwd(strPwd);
-stV2LTCA.set_stremailaddress(strEmailAddress);
-stV2LTCA.set_strcaptcha(strCapcha);
-iNonce = m_cmnUtils.getRnd();
-stV2LTCA.set_inonce(iNonce);
-stV2LTCA.set_ttimestamp(tTimeStamp);
+`stV2LTCA.set_ireqtype(REQ_VOUCHER_VEHICLE_TO_LTCA_USING_PROTO_BUFF);`
+`stV2LTCA.set_strusername(strUserName);`
+`stV2LTCA.set_strpwd(strPwd);`
+`stV2LTCA.set_stremailaddress(strEmailAddress);`
+`stV2LTCA.set_strcaptcha(strCapcha);`
+`iNonce = m_cmnUtils.getRnd();`
+`stV2LTCA.set_inonce(iNonce);`
+`stV2LTCA.set_ttimestamp(tTimeStamp);`
 
-std::string strSerialized;
-if (!stV2LTCA.SerializeToString(&strSerialized)) {
-       fprintf(stderr, "\nThe serialization failed on voucher request. "
-}
+`std::string strSerialized;`
+`if (!stV2LTCA.SerializeToString(&strSerialized)) {`
+       `fprintf(stderr, "\nThe serialization failed on voucher request. "`
+`}`
 
-strSerializedOutputData = encodeBase64(strSerialized, strSerialized.length());
+`strSerializedOutputData = encodeBase64(strSerialized, strSerialized.length());`
 
 
-...
+`...`
 
-xmlrpc_c::paramList serverMethodParams;
-serverMethodParams.add(xmlrpc_c::value_int(iReqType));
-serverMethodParams.add(xmlrpc_c::value_string(strSerializedOutputData));
+`xmlrpc_c::paramList serverMethodParams;`
+`serverMethodParams.add(xmlrpc_c::value_int(iReqType));`
+`serverMethodParams.add(xmlrpc_c::value_string(strSerializedOutputData));`
 
-...
+`...`
 
 ## Java APIs
-msgVoucherReq_V2LTCA.Builder voucherReq = msgVoucherReq_V2LTCA.newBuilder();
+`msgVoucherReq_V2LTCA.Builder voucherReq = msgVoucherReq_V2LTCA.newBuilder();`
 
-voucherReq.setIReqType(reqType);
-voucherReq.setStrUserName(strUserName);
-voucherReq.setStrPwd(strPassword);
-voucherReq.setStrEmailAddress(strEmailAddress);
-voucherReq.setStrCaptcha(strCaptcha);
-voucherReq.setINonce(iNonce);
-voucherReq.setTTimeStamp(tTimeStamp);
+`voucherReq.setIReqType(reqType);`
+`voucherReq.setStrUserName(strUserName);`
+`voucherReq.setStrPwd(strPassword);`
+`voucherReq.setStrEmailAddress(strEmailAddress);`
+`voucherReq.setStrCaptcha(strCaptcha);`
+`voucherReq.setINonce(iNonce);`
+`voucherReq.setTTimeStamp(tTimeStamp);`
 
-String encodedReq = Base64.encodeToString(voucherReq.build().toByteArray(), Base64.NO_WRAP);
+`String encodedReq = Base64.encodeToString(voucherReq.build().toByteArray(), Base64.NO_WRAP);`
 
-String response = (String) ltcaClient.call("ltca.operate", reqType, encodedReq);
+`String response = (String) ltcaClient.call("ltca.operate", reqType, encodedReq);`
 
 ## Python APIs
