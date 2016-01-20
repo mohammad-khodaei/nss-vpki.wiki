@@ -171,7 +171,7 @@ Tickets are processed by the appropriate service providers while users are not i
             optional msgSignature stSign = 14;
     };
 
-Pseudonym
+## Pseudonym
 Pseudonymous certificate is considered a conditional anonymous certificate, used to protect legitimate users' privacy. Users obtain the services, as X.509 certificate, without revealing their real identity. In order to obtain a pseudonymous certificate, the request should be sent to the PCA as the following format:
 
     message msgPsnymCertReq_V2PCA {
