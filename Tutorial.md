@@ -17,7 +17,7 @@ Further details on the main interfaces are discussed here.
   * RA_SERVER_URL = [https://192.168.100.4/cgi-bin/ra](https://192.168.100.4/cgi-bin/ra)
   * RA_METHOD_NAME = ra.operate
 
-# Request & Response Type Format Definitions
+# Request & Response Type Format
 
 ## LTCA
     REQ_X509_CERT_REQ_VEHICLE_TO_LTCA_USING_PROTO_BUFF                  120
