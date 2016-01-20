@@ -1,4 +1,6 @@
 Vehicular Communications (VC) are reaching a near deployment phase and will play an important role in improving road safety, driving efficiency and comfort. The industry and the academia have reached a consensus for the need of a Public Key Infrastructure (PKI), in order to achieve security, identity management, vehicle authentication, as well as preserve vehicle privacy. Moreover, a gamut of proprietary and safety applications, such as location-based services and pay-as-you-drive systems, are going to be offered to the vehicles. The emerging applications are posing new challenges for the existing Vehicular Public Key Infrastructure (VPKI) architectures to support Authentication, Authorization and Accountability (AAA), without exposing vehicle privacy. In this work we present an implementation of a VPKI that is compatible with the VC standards. We propose the use of tickets as cryptographic tokens to provide AAA and also preserve vehicle privacy against adversaries and the VPKI. Finally, we present the eciency results of our implementation to prove its applicability.
 
+![NSS-VPKI](https://github.com/mohammad-khodaei/nss-vpki/blob/master/Images/vpki_overview.jpg)
+
 You can read the paper from [here](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7013306).
 
