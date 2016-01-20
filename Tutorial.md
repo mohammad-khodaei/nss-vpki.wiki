@@ -47,12 +47,12 @@ Google Protocol Buffer is used to connect to the servers. In the following, you 
 
 ## General Info for the Interfaces
 Here, you can find information regarding the fields: 
-Fields	Values
-PCA_ID	1001
-LTCA_ID	1002
-RA_ID	1003
-iNonce	0-65535
-tTimeStamp	long int
+    Fields	Values
+    PCA_ID	1001
+    LTCA_ID	1002
+    RA_ID	1003
+    iNonce	0-65535
+    tTimeStamp	long int
 
 Nonce is an Integer random value (0-65535). Time-stamp identifies also the current time-stamp when the request is sent.
 
