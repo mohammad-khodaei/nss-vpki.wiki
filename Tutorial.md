@@ -1,5 +1,5 @@
 # Introduction
-The interfaces to connect to NSS-VPKI are elaborated below. You can download the entire interface file from [here](https://code.google.com/p/kth-vespa/source/browse/trunk/interfaces/interfaces.proto).
+The interfaces to connect to NSS-VPKI are elaborated below. You can download the entire interface file from [here](https://github.com/mohammad-khodaei/nss-vpki/blob/master/interfaces/interfaces.proto).
 
 Further details on the main interfaces are discussed here.
 
@@ -203,4 +203,4 @@ The response from PCA to the users is as follows:
             optional msgSignature stSign = 11;
     };
 
-You can download the entire interface file from [here](https://code.google.com/p/kth-vespa/source/browse/trunk/interfaces/interfaces.proto).
+You can download the entire interface file from [here](https://github.com/mohammad-khodaei/nss-vpki/blob/master/interfaces/interfaces.proto).
