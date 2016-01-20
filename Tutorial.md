@@ -54,13 +54,13 @@ bar | bar  | bar
 baz | baz  | baz
 
 
-    | Fields | Values | 
-    | ----|------|
-    | PCA_ID | 1001  | 
-    | LTCA_ID | 1002 | 
-    | RA_ID | 1003 | 
-    | iNonce | 0-65535 | 
-    | tTimeStamp | long int | 
+| Fields | Values
+| ----|------
+| PCA_ID | 1001 
+| LTCA_ID | 1002
+| RA_ID | 1003 
+| iNonce | 0-65535 
+| tTimeStamp | long int
 
 Nonce is an Integer random value (0-65535). Time-stamp identifies also the current time-stamp when the request is sent.
 
