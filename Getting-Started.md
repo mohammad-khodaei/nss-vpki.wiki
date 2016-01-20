@@ -28,7 +28,7 @@ LTCA, Long-Term Certificate Authority, is the responsible authority to issue vou
   * Private: 192.168.100.4
   * RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
   * RA_METHOD_NAME = ra.operate
-The Root-CA's and servers' certificates are available [certificates](https://kth-vespa.googlecode.com/svn/trunk/Certificates/Certificates.zip).
+The Root-CA's and servers' certificates are available [certificates](https://github.com/mohammad-khodaei/nss-vpki/blob/master/Certificates/Certificates.zip).
 
 
 ## LTCA Operational Code
@@ -102,4 +102,3 @@ As demonstrated here, the protocol buffer message should be serialized and encod
     String response = (String) ltcaClient.call("ltca.operate", reqType, encodedReq);
     
 ## Python APIs
-
