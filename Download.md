@@ -1,7 +1,5 @@
-Introduction
+### Libraries
+In order to connect to NSS-VPKI, you need to download the following libraries:
 
-Libraries
-In order to connect to VeSPA, you need to download the following libraries:
-
-Google Protocol Buffer Download
-XMLRPC XMLRP-c and aXMLRPC
+  * [Google Protocol Buffer](https://github.com/google/protobuf)
+  * XMLRPC: [XMLRP-c](http://xmlrpc-c.sourceforge.net/) and [aXMLRPC](https://github.com/timroes/aXMLRPC)
