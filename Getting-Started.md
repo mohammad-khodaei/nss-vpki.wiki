@@ -11,7 +11,7 @@ The interfaces to the PKI is located: [here](https://code.google.com/p/kth-vespa
 # Communication
 The communication to NSS-VPKI is through XMLRPC, available for every programming language. The libraries can be downloaded from [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) for C/C++, [Apache XML-RPC](http://ws.apache.org/xmlrpc/) for Java and [android-xmlrpc](https://code.google.com/p/android-xmlrpc/) for Android. A simple example is also availabe in [XML-RPC for C/C++ (Xmlrpc-c)](http://sourceforge.net/p/xmlrpc-c/code/HEAD/tree/trunk/examples/cpp/sample_add_client_complex.cpp).
 
-NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links: [C/C++](http://stackoverflow.com/questions/12283237/ignore-certificate-verification-for-self-signed-certificate-in-c), [Java](http://ws.apache.org/xmlrpc/ssl.html), [Android](http://stackoverflow.com/questions/9004222/what-change-in-xml-rpc-in-android-application-to-use-https-communication/9063005#9063005)
+NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links: [C/C++](http://stackoverflow.com/questions/12283237/ignore-certificate-verification-for-self-signed-certificate-in-c), [Java](http://ws.apache.org/xmlrpc/ssl.html), [Android].(http://stackoverflow.com/questions/9004222/what-change-in-xml-rpc-in-android-application-to-use-https-communication/9063005#9063005)
 
 ## Servers Details
 LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates.
