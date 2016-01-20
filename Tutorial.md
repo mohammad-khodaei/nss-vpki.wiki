@@ -43,7 +43,7 @@ Further details on the main interfaces are discussed here.
     RES_PSNYM_OCSP_PCA_TO_VEHICLE_USING_PROTO_BUFF                      228
 
 ## Interfaces
-Google Protocol Buffer is used to connect to the servers. In the following, you can find the interfaces to the servers for different services. Take into consideration that the "required fields" are required to be fulfilled. Otherwise, the serialization will be failed on the server.
+Google Protocol Buffer is used to connect to the servers. In the following, you can find the interfaces to the servers for different services. **Take into consideration that the "required fields" are required to be fulfilled. Otherwise, the serialization will be failed on the server.**
 
 ## General Info for the Interfaces
 Here, you can find information regarding the fields: 
