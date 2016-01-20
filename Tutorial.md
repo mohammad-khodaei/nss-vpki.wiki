@@ -1,5 +1,5 @@
 # Introduction
-The interfaces to connect to VeSPA are elaborated below. You can download the entire interface file from here.
+The interfaces to connect to NSS-VPKI are elaborated below. You can download the entire interface file from here.
 
 Further details on the main interfaces are discussed here.
 
@@ -117,7 +117,7 @@ The response format to receive X.509 certificate is defined as:
 
 
 ## Ticket
-VeSPA is a ticket-based system, equipping users to obtain their desired services using a valid ticket. Moreover, it provides Single-Sign-On (SSO) scheme so that users can get authenticated once and use the rest of the services, accordingly.
+NSS-VPKI is a ticket-based system, equipping users to obtain their desired services using a valid ticket. Moreover, it provides Single-Sign-On (SSO) scheme so that users can get authenticated once and use the rest of the services, accordingly.
 
 The format of a ticket is defined as below:
 
