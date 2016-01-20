@@ -1,21 +1,21 @@
 # Introduction
-The interfaces to connect to NSS-VPKI are elaborated below. You can download the entire interface file from here.
+The interfaces to connect to NSS-VPKI are elaborated below. You can download the entire interface file from [here](https://code.google.com/p/kth-vespa/source/browse/trunk/interfaces/interfaces.proto).
 
 Further details on the main interfaces are discussed here.
 
 ## Servers Configuration
-LTCA
-172.31.212.101
-LTCA_SERVER_URL = https://172.31.212.101/cgi-bin/ltca
-LTCA_METHOD_NAME = ltca.operate
-PCA
-172.31.212.102
-PCA_SERVER_URL = https://172.31.212.102/cgi-bin/pca
-PCA_METHOD_NAME = pca.operate
-RA
-Private: 192.168.100.4
-RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
-RA_METHOD_NAME = ra.operate
+* LTCA
+  * 172.31.212.101
+  * LTCA_SERVER_URL = [https://172.31.212.101/cgi-bin/ltca](https://172.31.212.101/cgi-bin/ltca)
+  * LTCA_METHOD_NAME = ltca.operate
+* PCA
+  * 172.31.212.102
+  * PCA_SERVER_URL = [https://172.31.212.102/cgi-bin/pca](https://172.31.212.102/cgi-bin/pca)
+  * PCA_METHOD_NAME = pca.operate
+* RA
+  * Private: 192.168.100.4
+  * RA_SERVER_URL = [https://192.168.100.4/cgi-bin/ra](https://192.168.100.4/cgi-bin/ra)
+  * RA_METHOD_NAME = ra.operate
 
 # Request & Response Type Format Definitions
 
@@ -113,7 +113,7 @@ The response format to receive X.509 certificate is defined as:
         `required msgError stErrInfo = 7;`
         `optional msgSignature stSign = 8;`
 `};`
-**NOTE: For the time being, LTCA supports issuing X.509 certificates with Elliptic Curve Digital Signature Algorithm (ECDSA). Take into consideration that X.509 certificates with RSA keys are not supported by LTCA. For further understanding on differences between ECDSA and RSA, you can read "Implementation of Elliptic Curve Digital Signature Algorithm" or "Analyzing the Energy Consumption of Security Protocols". Openssl and Bouncy Castle support ECDSA with appropriate curve. You can use NID_X9_62_prime256v1 for the curve, if you use openssl.**
+**NOTE: For the time being, LTCA supports issuing X.509 certificates with Elliptic Curve Digital Signature Algorithm (ECDSA). Take into consideration that X.509 certificates with RSA keys are not supported by LTCA. For further understanding on differences between ECDSA and RSA, you can read ["Implementation of Elliptic Curve Digital Signature Algorithm"](http://www.ijcaonline.org/volume2/number2/pxc387876.pdf) or ["Analyzing the Energy Consumption of Security Protocols"]("Analyzing the Energy Consumption of Security Protocols"). Openssl and Bouncy Castle support ECDSA with appropriate curve. You can use NID_X9_62_prime256v1 for the curve, if you use openssl.**
 
 
 ## Ticket
@@ -197,4 +197,4 @@ The response from PCA to the users is as follows:
         `required msgError stErrInfo = 10;`
         `optional msgSignature stSign = 11;`
 `};`
-You can download the entire interface file from here.
+You can download the entire interface file from [here](https://code.google.com/p/kth-vespa/source/browse/trunk/interfaces/interfaces.proto).
