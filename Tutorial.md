@@ -47,12 +47,6 @@ Google Protocol Buffer is used to connect to the servers. In the following, you 
 
 ## General Info for the Interfaces
 Here, you can find information regarding the fields: 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
-
 
 | Fields | Values
 | ----|------
