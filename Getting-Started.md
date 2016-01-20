@@ -11,7 +11,7 @@ The interfaces to the PKI is located: [here](https://code.google.com/p/kth-vespa
 # Communication
 The communication to NSS-VPKI is through XMLRPC, available for every programming language. The libraries can be downloaded from [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) for C/C++, [Apache XML-RPC](http://ws.apache.org/xmlrpc/) for Java and [android-xmlrpc](https://code.google.com/p/android-xmlrpc/) for Android. A simple example is also availabe in [XML-RPC for C/C++ (Xmlrpc-c)](http://sourceforge.net/p/xmlrpc-c/code/HEAD/tree/trunk/examples/cpp/sample_add_client_complex.cpp).
 
-NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links: C/C++, Java, Android
+NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links: [C/C++](http://stackoverflow.com/questions/12283237/ignore-certificate-verification-for-self-signed-certificate-in-c), [Java](http://ws.apache.org/xmlrpc/ssl.html), [Android](http://stackoverflow.com/questions/9004222/what-change-in-xml-rpc-in-android-application-to-use-https-communication/9063005#9063005)
 
 ## Servers Details
 LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates.
@@ -28,11 +28,11 @@ RA
 Private: 192.168.100.4
 RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
 RA_METHOD_NAME = ra.operate
-The Root-CA's and servers' certificates are available certificates.
+The Root-CA's and servers' certificates are available [certificates](https://kth-vespa.googlecode.com/svn/trunk/Certificates/Certificates.zip).
 
 
 ## LTCA Operational Code
-The code numbers below show the request and response type to communicate with the servers. In each request and response, there is a field called: ReqType? or ResType?. The client identifies a valid Request-Type while the servers replies with the corresponding Response-Type. For example, if you want to receive a Voucher, the client sends 120 in the ReqType? of the request while LTCA responses with 121 in the ResType?.
+The code numbers below show the request and response type to communicate with the servers. In each request and response, there is a field called: ReqType or ResType. The client identifies a valid Request-Type while the servers replies with the corresponding Response-Type. For example, if you want to receive a Voucher, the client sends 120 in the ReqType of the request while LTCA responses with 121 in the ResType.
 
 `REQ_VOUCHER_VEHICLE_TO_LTCA_USING_PROTO_BUFF                        120`
 `RES_VOUCHER_LTCA_TO_VEHICLE_USING_PROTO_BUFF                        121`
@@ -57,7 +57,7 @@ The code numbers below show the request and response type to communicate with th
 `RES_PSNYM_OCSP_PCA_TO_VEHICLE_USING_PROTO_BUFF                      228`
 
 # How to make a request
-As demonstrated here, the protocol buffer message should be serialized and encoded in Base64 format before sending to the servers. The client should specify the first parameter in XMLRPC as ReqType? while the second parameter as the serialized encoded protocol buffer message. The details of each field is pinpointed in Tutorial.
+As demonstrated here, the protocol buffer message should be serialized and encoded in Base64 format before sending to the servers. The client should specify the first parameter in XMLRPC as ReqType while the second parameter as the serialized encoded protocol buffer message. The details of each field is pinpointed in [Tutorial](https://github.com/mohammad-khodaei/nss-vpki/wiki/Tutorial).
 
 ## C/C++ APIs
 `interfaces::msgVoucherReq_V2LTCA stV2LTCA;`
