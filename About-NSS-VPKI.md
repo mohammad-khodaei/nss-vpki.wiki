@@ -1,5 +1,3 @@
-# Introduction
-
 This wiki enables users to interact with our VPKI to obtain credentials. 
 
 
