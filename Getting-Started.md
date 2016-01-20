@@ -16,18 +16,18 @@ NOTE: At the moment, please ignore certificate and host name verification (i.e.,
 ## Servers Details
 LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates.
 
-LTCA
-172.31.212.119
-LTCA_SERVER_URL = https://172.31.212.119/cgi-bin/ltca
-LTCA_METHOD_NAME = ltca.operate
-PCA
-172.31.212.102
-PCA_SERVER_URL = https://172.31.212.102/cgi-bin/pca
-PCA_METHOD_NAME = pca.operate
-RA
-Private: 192.168.100.4
-RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
-RA_METHOD_NAME = ra.operate
+* LTCA
+* * 172.31.212.119
+* * LTCA_SERVER_URL = https://172.31.212.119/cgi-bin/ltca
+* * LTCA_METHOD_NAME = ltca.operate
+* PCA
+* * 172.31.212.102
+* * PCA_SERVER_URL = https://172.31.212.102/cgi-bin/pca
+* * PCA_METHOD_NAME = pca.operate
+* RA
+* * Private: 192.168.100.4
+* * RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
+* * RA_METHOD_NAME = ra.operate
 The Root-CA's and servers' certificates are available [certificates](https://kth-vespa.googlecode.com/svn/trunk/Certificates/Certificates.zip).
 
 
