@@ -1,5 +1,5 @@
 # Introduction
-In order to communicate with VeSPA, you can follow the steps below to configure and setup your client. In order to communicate, VeSPA uses XMLRPC, a remote procedure call function. Google protocol buffer is used to serialize, deserialize and the compression on the messages.
+In order to communicate with NSS-VPKI, you can follow the steps below to configure and setup your client. In order to communicate, NSS-VPKI uses XMLRPC, a remote procedure call function. Google protocol buffer is used to serialize, deserialize and the compression on the messages.
 
 # Protocol Buffer
 Using Google Protocol-Buffer, one can communicate with the system in almost every language, as stated in official website. Before start sending the requests to the PKI, follow this link to read more about Google Protocol Buffer: Tutorials for Developers. You can also add the plugin into your IDE in Netbeans, or Eclipse. Since generating the classes from .proto file would happen only once, it suffices to generate it using the command. If it takes time to integrate the plugin, you can skip it.
@@ -9,7 +9,7 @@ NOTE: For the installation of Xtext in Eclipse, ONLY install Xbase, Xtext Runtim
 The interfaces to the PKI is located: here. Download this .proto file and compile the interface according to your desired language. You can compile and generate the corresponding classes either through the command, or the installed plugin in the IDE. Check Protocol Buffer Tutorial for more information.
 
 # Communication
-The communication to VeSPA is through XMLRPC, available for every programming language. The libraries can be downloaded from xmlrpc-c for C/C++, Apache XML-RPC for Java and android-xmlrpc for Android. A simple example is also availabe in example.
+The communication to NSS-VPKI is through XMLRPC, available for every programming language. The libraries can be downloaded from xmlrpc-c for C/C++, Apache XML-RPC for Java and android-xmlrpc for Android. A simple example is also availabe in example.
 
 NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links: C/C++, Java, Android
 
