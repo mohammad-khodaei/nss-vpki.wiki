@@ -56,7 +56,7 @@ Here, you can find information regarding the fields:
 | iNonce | 0-65535 
 | tTimeStamp | long int
 
-Nonce is an Integer random value (0-65535). Time-stamp identifies also the current time-stamp when the request is sent.
+Nonce is an integer random value (0-65535). Time-stamp identifies also the current time-stamp when the request is sent.
 
 
 ## Voucher
