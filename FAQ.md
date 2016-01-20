@@ -3,11 +3,11 @@ Here, some of the questions asked by other students are provided to facilitate y
 
 
 # Which libraries to install?
-For the Java developers, there might be a mismatch on using different jar files. Based on the feedback from other users, these libraries work perfectly fine:
+For the **Java developers**, there might be a mismatch on using different jar files. Based on the feedback from other users, these libraries work perfectly fine:
+  * apache-xmlrpc-3.1.3 (included xmlrpc-client and xmlrpc-common)
+  * apache common codec 1.9 [only use the Base64 library
 
-apache-xmlrpc-3.1.3 (included xmlrpc-client and xmlrpc-common)
-apache common codec 1.9 [only use the Base64 library
-You can download them from here.
+You can download them from [here](http://grepcode.com/snapshot/repo1.maven.org/maven2/org.apache.xmlrpc/xmlrpc-client/3.1.3).
 
 
 
@@ -36,10 +36,10 @@ The PKI does not provide CRL or OCSP for X.509 certificates. It only provides th
 
 
 # ERRORS
-kth-vespa returns appropriate errors for incorrect requests. Here, you can figure out some hints in case of receiving different errors.
+NSS-VPKI returns appropriate errors for incorrect requests. Here, you can figure out some hints in case of receiving different errors.
 
 ## How to check if the servers are working
-The following message shows that the LTCA server is properly running if you click on https://172.31.212.119/cgi-bin/ltca:
+The following message shows that the LTCA server is properly running if you click on [https://172.31.212.119/cgi-bin/ltca](https://172.31.212.119/cgi-bin/ltca):
 
 **405 Method must be POST**
 
