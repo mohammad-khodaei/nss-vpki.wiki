@@ -18,12 +18,12 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
 *  sudo apt-get install network-manager-vpnc-gnome
 *  Network settings -> + -> Choose a VPN Connection Type -> vpnc
 *  In the Editing tab
- *  `Connection Name: KTH`
- *  `Gateway: vpn.lan.kth.se`
- *  `Username: <username>@KTH.SE`
- *  `UserPassword: <eduroam\_pass> [Saved instead of Always Ask]`
- *  `Groupname: KTH-IPSEC`
- *  `GroupPass: unkna-krb [Saved instead of Always Ask]`
+ *  Connection Name: KTH
+ *  Gateway: vpn.lan.kth.se
+ *  Username: <username>@KTH.SE
+ *  UserPassword: <eduroam\_pass> [Saved instead of Always Ask]
+ *  Groupname: KTH-IPSEC
+ *  GroupPass: unkna-krb [Saved instead of Always Ask]
 
 *  In the Advanced Tab: 
  *  Routes: 172.31.212.0/24
