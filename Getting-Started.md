@@ -29,6 +29,7 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
  *  Routes: 172.31.212.0/24
  *  Mark: Use this connection only for resources on its network
 
+**Note: If you are within the campus and have wired Internet connection, you do not need to use VPN.**
 
 
 
