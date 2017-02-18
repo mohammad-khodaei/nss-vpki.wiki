@@ -16,14 +16,44 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
 ## Servers Details
 LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates.
 
-* LTCA
+* LTCA-1
   * 172.31.212.119
   * LTCA_SERVER_URL = https://172.31.212.119/cgi-bin/ltca
   * LTCA_METHOD_NAME = ltca.operate
-* PCA
+* LTCA-2
+  * 172.31.212.125
+  * LTCA_SERVER_URL = https://172.31.212.125/cgi-bin/ltca
+  * LTCA_METHOD_NAME = ltca.operate
+* LTCA-LOAD-BALANCER
+  * 172.31.212.114
+  * LTCA_SERVER_URL = https://172.31.212.114/cgi-bin/ltca
+  * LTCA_METHOD_NAME = ltca.operate
+
+* PCA-1
   * 172.31.212.102
   * PCA_SERVER_URL = https://172.31.212.102/cgi-bin/pca
   * PCA_METHOD_NAME = pca.operate
+* PCA-2
+  * 172.31.212.121
+  * PCA_SERVER_URL = https://172.31.212.121/cgi-bin/pca
+  * PCA_METHOD_NAME = pca.operate
+* PCA-3
+  * 172.31.212.100
+  * PCA_SERVER_URL = https://172.31.212.100/cgi-bin/pca
+  * PCA_METHOD_NAME = pca.operate
+* PCA-4
+  * 172.31.212.126
+  * PCA_SERVER_URL = https://172.31.212.126/cgi-bin/pca
+  * PCA_METHOD_NAME = pca.operate
+* PCA-5
+  * 172.31.212.113
+  * PCA_SERVER_URL = https://172.31.212.113/cgi-bin/pca
+  * PCA_METHOD_NAME = pca.operate
+* PCA-LOAD-BALANCER
+  * 172.31.212.122
+  * PCA_SERVER_URL = https://172.31.212.122/cgi-bin/pca
+  * PCA_METHOD_NAME = pca.operate
+
 * RA
   * Private: 192.168.100.4
   * RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
