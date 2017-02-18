@@ -15,18 +15,17 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
 
 ** Accessing the VMs
 
-To access the virtual machines, you need to be connected to the VPN network of KTH, see also \url{http://www.lan.kth.se/vpn/vpn.html}. These are the steps for Ubuntu: 
+To access the virtual machines, you need to be connected to the VPN network of KTH, see also http://www.lan.kth.se/vpn/vpn.html. These are the steps for Ubuntu: 
 
 *  sudo apt-get install network-manager-vpnc-gnome
 *  Network settings -> + -> Choose a VPN Connection Type -> vpnc
 *  In the Editing tab
-
-* *  `Connection Name: KTH`
-* *  `Gateway: vpn.lan.kth.se`
-* *  `Username: <username>@KTH.SE`
-* *  `UserPassword: <eduroam\_pass> [Saved instead of Always Ask]`
-* *  `Groupname: KTH-IPSEC`
-* *  `GroupPass: unkna-krb [Saved instead of Always Ask]`
+ *  `Connection Name: KTH`
+ *  `Gateway: vpn.lan.kth.se`
+ *  `Username: <username>@KTH.SE`
+ *  `UserPassword: <eduroam\_pass> [Saved instead of Always Ask]`
+ *  `Groupname: KTH-IPSEC`
+ *  `GroupPass: unkna-krb [Saved instead of Always Ask]`
 
 *  In the Advanced Tab: 
 
