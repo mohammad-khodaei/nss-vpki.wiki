@@ -51,7 +51,7 @@ LTCA, Long-Term Certificate Authority, is the responsible authority to issue vou
   * PCA_METHOD_NAME = pca.operate
 * PCA-LOAD-BALANCER
   * 172.31.212.122
-  * PCA_SERVER_URL = https://172.31.212.122/cgi-bin/pca
+  * PCA_SERVER_URL = https://172.31.212.122/cgi-bin/ltca
   * PCA_METHOD_NAME = pca.operate
 
 * RA
