@@ -13,7 +13,7 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
 
 **NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links:** [C/C++](http://stackoverflow.com/questions/12283237/ignore-certificate-verification-for-self-signed-certificate-in-c), [Java](http://ws.apache.org/xmlrpc/ssl.html), [Android](http://stackoverflow.com/questions/9004222/what-change-in-xml-rpc-in-android-application-to-use-https-communication/9063005#9063005).
 
-** Accessing the VMs
+**Accessing the VMs**
 
 To access the virtual machines, you need to be connected to the VPN network of KTH, see also http://www.lan.kth.se/vpn/vpn.html. These are the steps for Ubuntu: 
 
@@ -28,9 +28,8 @@ To access the virtual machines, you need to be connected to the VPN network of K
  *  `GroupPass: unkna-krb [Saved instead of Always Ask]`
 
 *  In the Advanced Tab: 
-
-* *  Routes: 172.31.212.0/24
-* *  Mark: Use this connection only for resources on its network
+ *  Routes: 172.31.212.0/24
+ *  Mark: Use this connection only for resources on its network
 
 
 
