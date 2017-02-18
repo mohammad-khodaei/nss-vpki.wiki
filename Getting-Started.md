@@ -34,7 +34,7 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
 
 
 ## Servers Details
-LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates.
+LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates. There are two servers, acting as load-balancer to distribute the workload among the servers appropriately. You can send your request directly to a specific server. 
 
 * LTCA-1
   * 172.31.212.119
