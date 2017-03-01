@@ -78,6 +78,7 @@ LTCA, Long-Term Certificate Authority, is the responsible authority to issue vou
   * Private: 192.168.100.4
   * RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
   * RA_METHOD_NAME = ra.operate
+
 The Root-CA's and servers' certificates are available [certificates](https://github.com/mohammad-khodaei/nss-vpki/blob/master/Certificates/Certificates.zip).
 
 
