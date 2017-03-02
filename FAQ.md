@@ -17,7 +17,7 @@ Here, you can find some hints on different steps.
 
 
 ## Obtaining Voucher
-Normally, the vouchers are sent immediately to your emails. Accepted domains are: "gmail.com", "kth.se", and "yahoo.com".  If it takes more than the usual time, contact us to figure out the problem.
+Normally, the vouchers are sent immediately to your emails. Accepted domains are: "gmail.com", "kth.se", and "yahoo.com". Apparently, some of email providers regulated new policies to prevent spammers. Emails from YAHOO works fine. If it takes more than the usual time, contact us to figure out the problem.
 
 
 ## Obtaining X.509 Certificate
