@@ -88,7 +88,7 @@ Here, you can find information regarding the fields:
 | tTimeStamp | long int
 
 Nonce is an integer random value (0-65535). Time-stamp identifies the current system time when the request is being sent. One can get the current system time using [standard time library in C++](http://stackoverflow.com/questions/997946/how-to-get-current-time-and-date-in-c) (e.g., `time_t timev;`
-`time(&timev);`), or using commands in Linux: `date +%s`. Note that your system needs to be loosely-synchronized with the VPKI; otherwise, your requests will no be proceeded. 
+`time(&timev);`), or using commands in Linux: `date +%s`. Note that your system needs to be loosely-synchronized with the VPKI; otherwise, your requests will not be proceeded. 
 
 
 ## Voucher
