@@ -106,7 +106,7 @@ The code numbers below show the request and response type to communicate with th
     RES_PSNYM_OCSP_PCA_TO_VEHICLE_USING_PROTO_BUFF                      228
 
 # How to make a request
-As demonstrated here, the protocol buffer message should be serialized and encoded in Base64 format before sending to the servers. The client should specify the first parameter in XMLRPC as ReqType while the second parameter as the serialized encoded protocol buffer message. The details of each field is pinpointed in [Tutorial](https://github.com/mohammad-khodaei/nss-vpki/wiki/Tutorial).
+As demonstrated here, the protocol buffer message should be serialized and encoded in Base64 format ([see encoding and decoding Base64 with C++](http://renenyffenegger.ch/notes/development/Base64/Encoding-and-decoding-base-64-with-cpp)) before sending to the servers. The client should specify the first parameter in XMLRPC as ReqType while the second parameter as the serialized encoded protocol buffer message. The details of each field is pinpointed in [Tutorial](https://github.com/mohammad-khodaei/nss-vpki/wiki/Tutorial).
 
 ## C/C++ APIs
     interfaces::msgVoucherReq_V2LTCA stV2LTCA;
