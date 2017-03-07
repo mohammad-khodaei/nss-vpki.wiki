@@ -87,7 +87,8 @@ Here, you can find information regarding the fields:
 | iNonce | 0-65535 
 | tTimeStamp | long int
 
-Nonce is an integer random value (0-65535). Time-stamp identifies also the current time-stamp when the request is sent.
+Nonce is an integer random value (0-65535). Time-stamp identifies also the current time-stamp when the request is sent. Once can get the current system time using [standard time library in C++](http://stackoverflow.com/questions/997946/how-to-get-current-time-and-date-in-c), e.g., (time_t timev;
+time(&timev);). 
 
 
 ## Voucher
