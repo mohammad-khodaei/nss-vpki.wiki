@@ -32,12 +32,6 @@ The PKI does not provide CRL or OCSP for X.509 certificates. It only provides th
 # ERRORS
 NSS-VPKI returns appropriate errors for incorrect requests. Here, you can figure out some hints in case of receiving different errors.
 
-## How to check if the servers are working
-The following message shows that the LTCA server is properly running if you click on [https://172.31.212.119/cgi-bin/ltca](https://172.31.212.119/cgi-bin/ltca):
-
-**405 Method must be POST**
-
-The Xmlrpc-c CGI server was unable to process your request. It could not process it even enough to generate an XML-RPC fault response.
 
 ## What does ERR_CODE_DESERIALIZATION_FAILED_USING_PROTO_BUFF error mean?
 This error indicates that at least one of the required fields is not fulfilled. Check the request to see if all the required fields are properly fulfilled.
