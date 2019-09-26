@@ -13,67 +13,21 @@ The communication to NSS-VPKI is through XMLRPC, available for every programming
 
 **NOTE: At the moment, please ignore certificate and host name verification (i.e., accept any) as illustrated in the following links:** [C/C++](http://stackoverflow.com/questions/12283237/ignore-certificate-verification-for-self-signed-certificate-in-c), [Java](http://ws.apache.org/xmlrpc/ssl.html), [Android](http://stackoverflow.com/questions/9004222/what-change-in-xml-rpc-in-android-application-to-use-https-communication/9063005#9063005). You can also ignore it in case of using Browsers; Chrome strictly block it and gives you an error (ERR_SSL_VERSION_OR_CIPHER_MISMATCH). You may use Firefox to consider it as an exception. 
 
-**Accessing the VMs:** To access the virtual machines, you need to be connected to the VPN network of KTH, see also http://www.lan.kth.se/vpn/vpn.html. These are the steps for Ubuntu: 
-
-*  sudo apt-get install network-manager-vpnc-gnome
-*  Network settings -> + -> Choose a VPN Connection Type -> vpnc
-*  In the Editing tab
- *  Connection Name: KTH
- *  Gateway: vpn.lan.kth.se
- *  Username: <username>@KTH.SE
- *  UserPassword: <eduroam\_pass> [Saved instead of Always Ask]
- *  Groupname: KTH-IPSEC
- *  GroupPass: unkna-krb [Saved instead of Always Ask]
-
-*  In the Advanced Tab: 
- *  Routes: 172.31.212.0/24
- *  Mark: Use this connection only for resources on its network
-
-**Note: If you are within the campus and have wired Internet connection, you do not need to use VPN.**
 
 
 
 ## Servers Details
 LTCA, Long-Term Certificate Authority, is the responsible authority to issue voucher, ticket, and X.509 certificates. PCA, Pseudonymous Certificate Authority, is responsible for issuing pseudonymous certificates. There are two servers, acting as load-balancer to distribute the workload among the servers appropriately. You can send your request directly to a specific server. The Root-CA's and servers' certificates are available [certificates](https://github.com/mohammad-khodaei/nss-vpki/blob/master/Certificates/Certificates.zip).
 
-* LTCA-1
+* LTCA
   * 172.31.212.119
   * LTCA_SERVER_URL = https://172.31.212.119/cgi-bin/ltca
   * LTCA_METHOD_NAME = ltca.operate
-* LTCA-2
-  * 172.31.212.125
-  * LTCA_SERVER_URL = https://172.31.212.125/cgi-bin/ltca
-  * LTCA_METHOD_NAME = ltca.operate
-* LTCA-LOAD-BALANCER
-  * 172.31.212.114
-  * LTCA_SERVER_URL = https://172.31.212.114/cgi-bin/ltca
-  * LTCA_METHOD_NAME = ltca.operate
 
-* PCA-1
+* PCA
   * 172.31.212.102
   * PCA_SERVER_URL = https://172.31.212.102/cgi-bin/pca
   * PCA_METHOD_NAME = pca.operate
-* PCA-2
-  * 172.31.212.121
-  * PCA_SERVER_URL = https://172.31.212.121/cgi-bin/pca
-  * PCA_METHOD_NAME = pca.operate
-* PCA-3
-  * 172.31.212.100
-  * PCA_SERVER_URL = https://172.31.212.100/cgi-bin/pca
-  * PCA_METHOD_NAME = pca.operate
-* PCA-4
-  * 172.31.212.126
-  * PCA_SERVER_URL = https://172.31.212.126/cgi-bin/pca
-  * PCA_METHOD_NAME = pca.operate
-* PCA-5
-  * 172.31.212.113
-  * PCA_SERVER_URL = https://172.31.212.113/cgi-bin/pca
-  * PCA_METHOD_NAME = pca.operate
-* PCA-LOAD-BALANCER
-  * 172.31.212.122
-  * PCA_SERVER_URL = https://172.31.212.122/cgi-bin/ltca
-  * PCA_METHOD_NAME = pca.operate
-
 * RA
   * Private: 192.168.100.4
   * RA_SERVER_URL = https://192.168.100.4/cgi-bin/ra
