@@ -5,17 +5,18 @@ Further details on the main interfaces are discussed here.
 
 ## Servers Configuration
 
-* LTCA-1
+* LTCA
   * 172.31.212.119
-  * LTCA_SERVER_URL = https://172.31.212.119/cgi-bin/ltca
+  * LTCA_SERVER_URL = http://35.228.121.137/cgi-bin/ltca
   * LTCA_METHOD_NAME = ltca.operate
-* PCA-1
+
+* PCA
   * 172.31.212.102
-  * PCA_SERVER_URL = https://172.31.212.102/cgi-bin/pca
+  * PCA_SERVER_URL = http://35.228.111.8/cgi-bin/pca
   * PCA_METHOD_NAME = pca.operate
 * RA
-  * Private: 192.168.100.4
-  * RA_SERVER_URL = [https://192.168.100.4/cgi-bin/ra](https://192.168.100.4/cgi-bin/ra)
+  * Private: 
+  * RA_SERVER_URL = https://x.x.x.x/cgi-bin/ra
   * RA_METHOD_NAME = ra.operate
 
 # Request & Response Type Format
