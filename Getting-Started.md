@@ -6,7 +6,7 @@ Using Google Protocol-Buffer, one can communicate with the system in almost ever
 
 **NOTE: For the installation of Xtext in Eclipse, ONLY install Xbase, Xtext Runtime and Xtext SDK of 2.4.2 version (instead of 2.3).**
 
-The interfaces to the PKI is located: [here](https://code.google.com/p/kth-vespa/source/browse/trunk/interfaces/interfaces.proto). Download this .proto file and compile the interface according to your desired language. You can compile and generate the corresponding classes either through the command, or the installed plugin in the IDE. Check [Protocol Buffer Tutorial](https://developers.google.com/protocol-buffers/docs/tutorials) for more information.
+The interfaces to the PKI is located: [here](https://github.com/mohammad-khodaei/nss-vpki/blob/master/interfaces/interfaces.proto). Download this .proto file and compile the interface according to your desired language. You can compile and generate the corresponding classes either through the command, or the installed plugin in the IDE. Check [Protocol Buffer Tutorial](https://developers.google.com/protocol-buffers/docs/tutorials) for more information.
 
 # Communication
 The communication to NSS-VPKI is through XMLRPC, available for every programming language. The libraries can be downloaded from [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) for C/C++, [Apache XML-RPC](http://ws.apache.org/xmlrpc/) for Java and [android-xmlrpc](https://code.google.com/p/android-xmlrpc/) for Android. A simple example is also availabe in [XML-RPC for C/C++ (Xmlrpc-c)](http://sourceforge.net/p/xmlrpc-c/code/HEAD/tree/trunk/examples/cpp/sample_add_client_complex.cpp).
