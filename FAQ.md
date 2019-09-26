@@ -10,18 +10,12 @@ For the **Java developers**, there might be a mismatch on using different jar fi
 You can download them from [here](http://grepcode.com/snapshot/repo1.maven.org/maven2/org.apache.xmlrpc/xmlrpc-client/3.1.3).
 
 
-
 # Hints on different steps
 Here, you can find some hints on different steps.
 
 
-
-## Obtaining Voucher
-Normally, the vouchers are sent immediately to your emails. Accepted domains are: "gmail.com", "kth.se", and "yahoo.com". Apparently, some of email providers regulated new policies to prevent spammers. Emails from GMAIL and YAHOO work fine; KTH seems to drop such emails since they are not encrypted. If it takes more than the usual time, contact us to figure out the problem.
-
-
 ## Obtaining X.509 Certificate
-Include your email address into the CSR as: "emailAddress"
+Include your email address into the CSR as: "emailAddress". Accepted domains are: "gmail.com", "kth.se", and "yahoo.com". Apparently, some of email providers regulated new policies to prevent spammers. Emails from GMAIL and YAHOO work fine; KTH seems to drop such emails since they are not encrypted. 
 Make sure the CSR is properly generated. It starts with "-----BEGIN CERTIFICATE REQUEST-----" and ends with "-----END CERTIFICATE REQUEST-----".
 
 
