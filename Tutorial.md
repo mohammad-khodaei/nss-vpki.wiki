@@ -7,12 +7,12 @@ Further details on the main interfaces are discussed here.
 
 * LTCA
   * 172.31.212.119
-  * LTCA_SERVER_URL = http://35.228.121.137/cgi-bin/ltca
+  * LTCA_SERVER_URL = https://34.98.123.91/cgi-bin/ltca
   * LTCA_METHOD_NAME = ltca.operate
 
 * PCA
   * 172.31.212.102
-  * PCA_SERVER_URL = http://35.228.111.8/cgi-bin/pca
+  * PCA_SERVER_URL = https://35.227.255.141/cgi-bin/pca
   * PCA_METHOD_NAME = pca.operate
 * RA
   * Private: 
