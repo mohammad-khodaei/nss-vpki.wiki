@@ -6,12 +6,10 @@ Further details on the main interfaces are discussed here.
 ## Servers Configuration
 
 * LTCA
-  * 172.31.212.119
   * LTCA_SERVER_URL = https://34.98.123.91/cgi-bin/ltca
   * LTCA_METHOD_NAME = ltca.operate
 
 * PCA
-  * 172.31.212.102
   * PCA_SERVER_URL = https://35.227.255.141/cgi-bin/pca
   * PCA_METHOD_NAME = pca.operate
 * RA
