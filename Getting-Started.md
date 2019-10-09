@@ -103,3 +103,15 @@ As demonstrated here, the protocol buffer message should be serialized and encod
     String response = (String) ltcaClient.call("ltca.operate", reqType, encodedReq);
     
 ## Python APIs
+    def __generate_x509_req(self, x509_csr):
+        msgX509CertReq_V2LTCA = interfaces_pb2.msgX509CertReq_V2LTCA()
+        msgX509CertReq_V2LTCA.iReqType = 122
+        msgX509CertReq_V2LTCA.iLTCAIdRange = 1002
+        msgX509CertReq_V2LTCA.strProofOfPossessionVoucher = ""
+        msgX509CertReq_V2LTCA.strX509CertReq = x509_csr
+        msgX509CertReq_V2LTCA.iNonce = random.randint(0, 65535)
+        msgX509CertReq_V2LTCA.tTimeStamp = int(time.time())
+        msgX509CertReq_V2LTCA.strDNSExtension = ""
+        serialzed_to_string = msgX509CertReq_V2LTCA.SerializeToString()
+        encoded_req = base64.b64encode(serialzed_to_string)
+        return encoded_req.decode('UTF-8')
