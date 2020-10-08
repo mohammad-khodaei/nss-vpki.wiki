@@ -6,11 +6,11 @@ Further details on the main interfaces are discussed here.
 ## Servers Configuration
 
 * LTCA
-  * LTCA_SERVER_URL = https://34.98.123.91/cgi-bin/ltca
+  * LTCA_SERVER_URL = https://35.244.137.131/cgi-bin/ltca
   * LTCA_METHOD_NAME = ltca.operate
 
 * PCA
-  * PCA_SERVER_URL = https://35.227.255.141/cgi-bin/pca
+  * PCA_SERVER_URL = https://35.241.44.202/cgi-bin/pca
   * PCA_METHOD_NAME = pca.operate
 * RA
   * Private: 
@@ -56,14 +56,14 @@ Here, you can find information regarding the fields:
 | iNonce | 0-65535 
 | tTimeStamp | long int
 
-Nonce is an integer random value (0-65535). Time-stamp identifies the current system time when the request is being sent. One can get the current system time using [standard time library in C++](http://stackoverflow.com/questions/997946/how-to-get-current-time-and-date-in-c) (e.g., `time_t timev;`
-`time(&timev);`), or using commands in Linux: `date +%s`. Note that your system needs to be loosely-synchronized with the VPKI; otherwise, your requests will not be proceeded. 
+The nonce is an integer random value (0-65535). Time-stamp identifies the current system time when the request is being sent. One can get the current system time using [standard time library in C++](http://stackoverflow.com/questions/997946/how-to-get-current-time-and-date-in-c) (e.g., `time_t timev;`
+`time(&timev);`), or using commands in Linux: `date +%s`. Note that your system needs to be loosely-synchronized with the VPKI; otherwise, your requests will not proceed. 
 
 
 ## Voucher
 Obtaining an X.509 certificate requires getting a voucher from LTCA. Having sent a voucher request to the server, a valid voucher is sent to your email to be used in obtaining an X.509 certificate.
 
-**NOTE: Each email address can be used to obtain a voucher. Store the generated private key when the request is sent. If you lost your certificate, you can contact the admins of the Wiki to receive your certificate. Later on, you can also fetch your certificate from LDAP directory. (LDAP is not supported yet.)**
+**NOTE: Each email address can be used to obtain a voucher. Store the generated private key when the request is sent. If you lost your certificate, you can contact the admins of the Wiki to receive your certificate. Later on, you can also fetch your certificate from the LDAP directory. (LDAP is not supported yet.)**
 
 The voucher request format is defined as below:
 
@@ -118,11 +118,11 @@ The response format to receive X.509 certificate is defined as:
             optional msgSignature stSign = 8;
     };
 
-**NOTE: For the time being, LTCA supports issuing X.509 certificates with Elliptic Curve Digital Signature Algorithm (ECDSA). Take into consideration that X.509 certificates with RSA keys are not supported by LTCA. For further understanding on differences between ECDSA and RSA, you can read ["Implementation of Elliptic Curve Digital Signature Algorithm"](http://www.ijcaonline.org/volume2/number2/pxc387876.pdf) or ["Analyzing the Energy Consumption of Security Protocols"]("Analyzing the Energy Consumption of Security Protocols"). Openssl and Bouncy Castle support ECDSA with appropriate curve. You can use NID_X9_62_prime256v1 for the curve, if you use openssl.**
+**NOTE: For the time being, LTCA supports issuing X.509 certificates with Elliptic Curve Digital Signature Algorithm (ECDSA). Take into consideration that X.509 certificates with RSA keys are not supported by LTCA. For further understanding of differences between ECDSA and RSA, you can read ["Implementation of Elliptic Curve Digital Signature Algorithm"](http://www.ijcaonline.org/volume2/number2/pxc387876.pdf) or ["Analyzing the Energy Consumption of Security Protocols"]("Analyzing the Energy Consumption of Security Protocols"). Openssl and Bouncy Castle support ECDSA with an appropriate curve. You can use NID_X9_62_prime256v1 for the curve if you use OpenSSL.**
 
 
 ## Ticket
-NSS-VPKI is a ticket-based system, equipping users to obtain their desired services using a valid ticket. Moreover, it provides Single-Sign-On (SSO) scheme so that users can get authenticated once and use the rest of the services, accordingly.
+NSS-VPKI is a ticket-based system, equipping users to obtain their desired services using a valid ticket. Moreover, it provides a Single-Sign-On (SSO) scheme so that users can get authenticated once and use the rest of the services, accordingly.
 
 The format of a ticket is defined as below:
 
