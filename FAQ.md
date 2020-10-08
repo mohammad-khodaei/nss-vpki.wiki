@@ -15,7 +15,7 @@ Here, you can find some hints on different steps.
 
 
 ## Obtaining X.509 Certificate
-Include your email address into the CSR as: "emailAddress". Accepted domains are: "gmail.com", "kth.se", and "yahoo.com". Apparently, some of email providers regulated new policies to prevent spammers. Emails from GMAIL and YAHOO work fine; KTH seems to drop such emails since they are not encrypted. 
+Include your email address into the CSR as "emailAddress". Accepted domains are: "gmail.com", "kth.se", and "yahoo.com". Apparently, some email providers regulated new policies to prevent spammers. Emails from GMAIL and YAHOO work fine; KTH seems to drop such emails since they are not encrypted. 
 Make sure the CSR is properly generated. It starts with "-----BEGIN CERTIFICATE REQUEST-----" and ends with "-----END CERTIFICATE REQUEST-----".
 
 
@@ -26,7 +26,7 @@ Make sure the CSR is properly generated. It starts with "-----BEGIN CERTIFICATE 
 
 
 ## Revocation
-The PKI does not provide CRL or OCSP for X.509 certificates. It only provides them for anonymous credentials (the pseudonyms).
+The PKI does not provide CRL or OCSP for X.509 certificates. It only provides them with anonymous credentials (the pseudonyms).
 
 
 # ERRORS
