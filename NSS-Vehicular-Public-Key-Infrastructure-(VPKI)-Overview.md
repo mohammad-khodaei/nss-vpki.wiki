@@ -5,9 +5,9 @@ Vehicular Communications (VC) are reaching a near deployment phase and will play
 
 ### Related publications
 
-1. M. Khodaei, H. Noroozi, and P. Papadimitratos, "Scaling Pseudonymous Authentication for Large Mobile Systems," in Proceedings of the ACM Conference on Security and Privacy in Wireless & Mobile Networks (WiSec), Miami, FL, USA, May 2019. \[Full-text\](https://dl.acm.org/doi/10.1145/3317549.3323410) \[Slides\](https://people.kth.se/~khodaei/files/papers/acm-wisec19/wisec19-scaling-psnyms-auth-vpkiaas-slides.pdf) 
+1. M. Khodaei, H. Noroozi, and P. Papadimitratos, "Scaling Pseudonymous Authentication for Large Mobile Systems," in Proceedings of the ACM Conference on Security and Privacy in Wireless & Mobile Networks (WiSec), Miami, FL, USA, May 2019. [Full-text](https://dl.acm.org/doi/10.1145/3317549.3323410), [Slides](https://people.kth.se/~khodaei/files/papers/acm-wisec19/wisec19-scaling-psnyms-auth-vpkiaas-slides.pdf) 
 
-2. M. Khodaei, H. Jin, and P. Papadimitratos, "SECMACE: Scalable and Robust Identity and Credential Management Infrastructure in Vehicular Communication Systems," in IEEE Transactions on Intelligent Transportation Systems (IEEE T-ITS), April 2018. \[Full-text\](https://ieeexplore.ieee.org/abstract/document/8332521) \[Slides\](https://people.kth.se/~khodaei/files/papers/tits18/tits18-secmace-slides.pdf) 
+2. M. Khodaei, H. Jin, and P. Papadimitratos, "SECMACE: Scalable and Robust Identity and Credential Management Infrastructure in Vehicular Communication Systems," in IEEE Transactions on Intelligent Transportation Systems (IEEE T-ITS), April 2018. [Full-text](https://ieeexplore.ieee.org/abstract/document/8332521), [Slides](https://people.kth.se/~khodaei/files/papers/tits18/tits18-secmace-slides.pdf) 
 
 3. M. Khodaei and P. Papadimitratos, "The Key to Intelligent Transportation: Identity and Credential Management in Vehicular Communication Systems," in IEEE Vehicular Technology Magazine (IEEE VT Mag.), Dec. 2015. [Full-text](https://ieeexplore.ieee.org/document/7317862) [Slides](https://people.kth.se/~khodaei/files/papers/vt-mag/vtmag15-key-to-its-slides.pdf) 
 
